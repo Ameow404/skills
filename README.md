@@ -4,6 +4,9 @@ Reusable Claude Code skills and one copyable workflow, by Ame.
 
 ## Skills (invokable instruction packs)
 
+- **ame-review** — read-only independent reviewer / idea generator for research and Auto Research
+  checkpoints (review / ideas / gate); verifies evidence, hunts for counterexamples, and proposes
+  falsifiable next steps without taking over execution.
 - **arxiv-cs-digest** — daily arXiv CS digest workflow (fetch candidates, select 5–15,
   materialize PDFs, write a Chinese briefing with unit/author verification).
 - **build-academic-poster-html** — dense, print-size academic posters as self-contained HTML.
